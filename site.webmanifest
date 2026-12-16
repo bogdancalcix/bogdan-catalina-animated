@@ -1,0 +1,21 @@
+{
+  "name": "Bogdan & Cătălina · 28.05.2027",
+  "short_name": "Bogdan & Cătălina",
+  "description": "Invitația noastră de nuntă · Padova, 28 mai 2027",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F9F4EC",
+  "theme_color": "#F9F4EC",
+  "icons": [
+    {
+      "src": "favicon-32x32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}

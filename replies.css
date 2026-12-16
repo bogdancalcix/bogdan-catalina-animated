@@ -1,0 +1,68 @@
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{--wine:#681d2c;--gold:#ab813f;--line:#d9bd87;--paper:#fffaf0;color:#49372f;background:var(--paper);font:500 19px/1.35 'Cormorant Garamond',Georgia,serif}
+body,h1,h2,p{margin:0}
+button,input{font:inherit;color:inherit}
+button,input,.paper,article{border:1px solid var(--line);background:#fffdf6}
+button{color:var(--wine);cursor:pointer;padding:9px 22px;min-height:44px;border-radius:30px}
+button:disabled{opacity:.6;cursor:wait}
+button:hover,.solid,button[aria-pressed=true]{color:var(--paper);background:var(--wine);border-color:var(--wine)}
+.solid:hover{background:#491321}
+:focus-visible{outline:2px solid #996729;outline-offset:3px}
+input{padding:10px 14px;min-width:0;width:100%;border-radius:4px}
+.caps,footer,.tag,#status,dt{font:500 13px/1.5 'Cormorant SC',Georgia,serif;letter-spacing:.13em;color:#805723;text-transform:uppercase}
+#gate,header{text-align:center;background:#f9e3bf url(vineyard.webp) center/100% 100% no-repeat}
+#gate{display:grid;place-items:center;min-height:max(630px,100svh);padding:56px 22px 13vh}
+.paper{position:relative;width:min(100%,510px);background:#fffaf0f7;box-shadow:0 12px 50px #51340925,0 0 0 6px #fffaf0;outline:1px solid #c9ab73;outline-offset:-10px;padding:52px 26px}
+h1{font:400 clamp(46px,6vw,82px)/1.2 'Pinyon Script',cursive;color:var(--wine);margin:14px 0}
+.paper h1{font-size:clamp(34px,8.5vw,58px)}
+em{font:italic 400 .62em 'Cormorant Garamond';color:var(--gold)}
+h2{font:italic 400 clamp(26px,4vw,36px)/1.15 'Cormorant Garamond';color:var(--wine)}
+.olive{width:37px;margin:2px auto 10px}
+form{margin:30px auto 0;max-width:314px}
+form input{margin:8px 0 16px;text-align:center;letter-spacing:.2em}
+form button{width:100%}
+[role=alert]:not(:empty){text-align:center;color:#8c1f23;margin:0 auto 15px}
+footer{text-align:center;padding:35px 0;font-size:12px}
+footer a{color:inherit;text-decoration:none}
+footer img{display:block;margin:0 auto 13px}
+header{padding:48px 12px 100px;background-size:cover;background-position:center 21%;border-bottom:1px solid var(--line)}
+header h1:focus{outline:none}
+.wrap{max-width:1140px;margin:-85px auto 0;padding:0 26px;min-height:54vh}
+.actions,.tools{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}
+.actions{margin-bottom:26px}
+#stats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+#stats button{font-size:17px;border-radius:4px;padding:14px 5px;line-height:1.13;text-wrap:balance;display:flex;flex-direction:column;align-items:center}
+strong{font-size:42px;font-weight:400;margin-bottom:6px}
+.tools{justify-content:space-between;margin:28px 0 18px}
+#search{max-width:420px}
+article{margin:14px 0;padding:22px 28px;border-color:#e4cfaa;box-shadow:0 5px 16px #67442308;overflow-wrap:anywhere}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top h2{flex:1 1 200px;font-size:31px}
+.tag{color:#42512b;background:#eef0df;border-radius:24px;padding:5px 14px;letter-spacing:.07em}
+.no{background:#fae8df;color:var(--wine)}
+time{color:#715a43;font-size:16px}
+dl{margin:14px 0 0;display:grid;grid-template-columns:150px 1fr;gap:8px 12px}
+dt{letter-spacing:.08em;padding-top:3px}
+dd{margin:0;white-space:pre-wrap}
+blockquote{border-top:1px solid #dfcda9;margin:15px 0 0;padding-top:14px;white-space:pre-wrap;font-size:22px;font-style:italic}
+@media(max-width:900px){#stats{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){
+ #gate{background-image:url(valley.webp);padding-bottom:18vh}
+ .paper{padding:40px 18px}
+ header{background-image:url(valley.webp);background-position:center 32%;padding:64px 8px 86px}
+ header .caps{font-size:11px}
+ header h1{font-size:54px}
+ .wrap{padding:0 13px;margin-top:-74px}
+ .actions{gap:5px}
+ .actions button{font-size:16px;padding:7px 10px}
+ #stats{gap:6px}
+ #stats button{font-size:15px;padding:10px 3px}
+ strong{font-size:34px}
+ article{padding:18px}
+ #search{max-width:none}
+ dl{display:block}
+ dt{margin-top:8px}
+ .top h2{flex-basis:100%}
+ .tools{margin-top:18px}
+}

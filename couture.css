@@ -1,0 +1,302 @@
+/* ==========================================================================
+   CĂTĂLINA & BOGDAN · 28.05.2027 — Haute-Couture Refinements (1–7)
+   Preserves 100% of the romantic full-bleed Italian villa soul while
+   elevating typography, warm sunlight scrims, velvet texture, floating
+   hairline language bar, aligned venue baselines, and silky transitions.
+   ========================================================================== */
+
+:root {
+  --ease-couture: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* #2 · Warm Deep-Espresso Radial Vignettes (replaces cool neutral-black scrims) */
+  --scrim-warm-hero:
+    radial-gradient(ellipse 72% 58% at 50% 48%, rgba(28, 16, 14, 0.44) 0%, rgba(28, 16, 14, 0.14) 68%, rgba(28, 16, 14, 0.30) 100%),
+    linear-gradient(180deg, rgba(28, 16, 14, 0.24) 0%, rgba(28, 16, 14, 0.08) 38%, rgba(28, 16, 14, 0.50) 100%);
+
+  --scrim-warm-hills:
+    radial-gradient(ellipse 76% 64% at 50% 54%, rgba(28, 16, 14, 0.58) 0%, rgba(28, 16, 14, 0.26) 72%, rgba(28, 16, 14, 0.34) 100%),
+    linear-gradient(180deg, rgba(28, 16, 14, 0.10) 0%, rgba(28, 16, 14, 0.36) 45%, rgba(28, 16, 14, 0.44) 100%);
+
+  --scrim-warm-closing:
+    radial-gradient(ellipse 70% 56% at 50% 50%, rgba(28, 16, 14, 0.44) 0%, rgba(28, 16, 14, 0.16) 72%, rgba(28, 16, 14, 0.34) 100%),
+    linear-gradient(180deg, rgba(28, 16, 14, 0.20) 0%, rgba(28, 16, 14, 0.14) 42%, rgba(28, 16, 14, 0.48) 100%);
+}
+
+/* Warm sunlight scrim overlays */
+.scrim-warm-hero {
+  background-image: var(--scrim-warm-hero);
+}
+
+.scrim-warm-hills {
+  background-image: var(--scrim-warm-hills);
+}
+
+.scrim-warm-closing {
+  background-image: var(--scrim-warm-closing);
+}
+
+/* #1 · Sculptural Light Serif Structural Section Headings (Cormorant Garamond 300) */
+.section-heading-couture {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: clamp(2.35rem, 6.2vw, 3.45rem);
+  line-height: 1.1;
+  letter-spacing: -0.01em;
+}
+
+/* #3 · Whisper-Thin Floating Hairline Language Bar (RO · EN · IT) */
+.lang-bar {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 50;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(196, 163, 98, 0.44);
+  background: rgba(52, 16, 25, 0.48);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 8px 24px rgba(24, 12, 10, 0.16);
+  transition: background-color 360ms var(--ease-couture),
+              border-color 360ms var(--ease-couture),
+              box-shadow 360ms var(--ease-couture);
+}
+
+.lang-bar.is-scrolled {
+  background: rgba(249, 244, 236, 0.90);
+  border-color: rgba(164, 128, 68, 0.36);
+  box-shadow: 0 8px 26px rgba(38, 29, 25, 0.08);
+}
+
+.lang-pill-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+  min-height: 32px;
+  padding-inline: 0.35rem;
+  font-family: var(--font-caps);
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: rgba(249, 244, 236, 0.76);
+  transition: color 220ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.lang-pill-link::after {
+  content: "";
+  position: absolute;
+  left: 0.35rem;
+  right: 0.35rem;
+  bottom: 0.25rem;
+  height: 1px;
+  background: var(--gold-light);
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 320ms var(--ease-couture), background-color 260ms ease;
+}
+
+.lang-pill-link:hover {
+  color: var(--cream);
+}
+
+.lang-pill-link[aria-current="true"] {
+  color: var(--gold-light);
+}
+
+.lang-pill-link[aria-current="true"]::after {
+  transform: scaleX(1);
+}
+
+.lang-bar-sep {
+  color: rgba(226, 198, 138, 0.45);
+  font-size: 0.7rem;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Scrolled ivory state */
+.lang-bar.is-scrolled .lang-pill-link {
+  color: var(--muted-foreground);
+}
+
+.lang-bar.is-scrolled .lang-pill-link:hover {
+  color: var(--ink);
+}
+
+.lang-bar.is-scrolled .lang-pill-link[aria-current="true"] {
+  color: var(--burgundy);
+}
+
+.lang-bar.is-scrolled .lang-pill-link[aria-current="true"]::after {
+  background: var(--gold-deep);
+}
+
+.lang-bar.is-scrolled .lang-bar-sep {
+  color: rgba(164, 128, 68, 0.45);
+}
+
+/* #4 · Organic Venetian Velvet Burgundy (replaces mechanical crosshatch .linen) */
+.linen {
+  position: relative;
+  background-color: #4a1420 !important;
+  background-image:
+    radial-gradient(ellipse 85% 65% at 50% 16%, rgba(126, 36, 54, 0.58) 0%, rgba(74, 20, 32, 0.25) 55%, rgba(44, 10, 18, 0.65) 100%) !important;
+  background-size: cover !important;
+}
+
+.linen::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='v'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.88' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23v)'/%3E%3C/svg%3E");
+}
+
+.linen > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Generous ornate-card breathing room around double-gold SVG border on mobile */
+.ornate-card-pad {
+  padding-inline: 2.25rem !important;
+}
+
+.ornate-card-pad--hotel {
+  padding-block: 3rem !important;
+}
+
+@media (min-width: 640px) {
+  .ornate-card-pad {
+    padding-inline: 3.35rem !important;
+  }
+
+  .ornate-card-pad--hotel {
+    padding-block: 3.25rem !important;
+  }
+}
+
+.hero-text-shadow {
+  text-shadow: 0 2px 20px rgba(26, 14, 12, 0.48);
+}
+
+.hills-text-shadow {
+  text-shadow: 0 2px 16px rgba(24, 14, 12, 0.45);
+}
+
+.title-amp {
+  font-family: var(--font-serif);
+  font-size: 0.84em;
+  font-weight: 300;
+  font-style: italic;
+  padding-inline: 0.22em;
+}
+
+/* #5 · Equalized Venue Card Baselines + Whisper Sepia Map Keyline */
+.venue-card-body {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  align-items: center;
+}
+
+.venue-card-cta {
+  margin-top: auto;
+  padding-top: 1.35rem;
+}
+
+.map-aperture {
+  position: relative;
+}
+
+.map-aperture::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(196, 163, 98, 0.34);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* #6 · Silky Conditional RSVP Grid-Row Glide & Language Crossfade */
+.rsvp-drawer {
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  margin-top: 0 !important;
+  pointer-events: none;
+  transition: grid-template-rows 380ms var(--ease-couture),
+              opacity 280ms ease,
+              margin-top 380ms var(--ease-couture);
+}
+
+.rsvp-drawer.is-open {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  margin-top: 2rem !important;
+  pointer-events: auto;
+}
+
+.rsvp-drawer-inner {
+  overflow: hidden;
+}
+
+[data-i18n],
+[data-i18n-title] {
+  transition: opacity 150ms ease;
+}
+
+body.is-lang-switching [data-i18n],
+body.is-lang-switching [data-i18n-title] {
+  opacity: 0;
+}
+
+/* Final 1% Micro-Polishes */
+@keyframes closingBreath {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.055);
+  }
+}
+
+.closing-twilight-img {
+  filter: sepia(0.14) saturate(1.12) brightness(0.95) contrast(1.03);
+  transform-origin: center 50%;
+  animation: closingBreath 16s ease-in-out infinite alternate;
+  will-change: transform;
+}
+
+.tap-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-block: 0.5rem;
+}
+
+input,
+textarea {
+  transition: border-color 300ms var(--ease-couture);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rsvp-drawer,
+  [data-i18n],
+  [data-i18n-title],
+  .lang-bar,
+  input,
+  textarea {
+    transition: none;
+  }
+  .closing-twilight-img {
+    animation: none;
+  }
+}
